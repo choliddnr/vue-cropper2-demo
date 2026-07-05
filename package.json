@@ -12,7 +12,8 @@
     "format": "oxfmt src/"
   },
   "dependencies": {
-    "vue": "^3.5.38"
+    "vue": "^3.5.38",
+    "vue-cropperjs2": "0.0.5"
   },
   "devDependencies": {
     "@tsconfig/node24": "^24.0.4",
